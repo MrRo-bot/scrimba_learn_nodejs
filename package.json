@@ -1,0 +1,15 @@
+{
+  "name": "from-the-other-side",
+  "version": "1.0.0",
+  "description": "A platform for sharing supernatural encounters",
+  "license": "ISC",
+  "author": "MrRobot",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --watch server.js"
+  },
+  "dependencies": {
+    "sanitize-html": "^2.17.0"
+  }
+}
